@@ -13,7 +13,7 @@ let dummyHash: string | undefined
 export async function POST(request: Request) {
   if (!isAuthConfigured()) {
     return NextResponse.json(
-      { error: 'Sign-in is unavailable: the server is missing JWT_SECRET.' },
+      { error: 'Sign-in is unavailable: JWT_SECRET is missing or shorter than 32 characters.' },
       { status: 503 },
     )
   }

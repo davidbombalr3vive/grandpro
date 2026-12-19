@@ -37,8 +37,8 @@ export function AuthShell({ title, description, configured, children }: AuthShel
               >
                 <AlertTriangle className="mt-0.5 size-4 shrink-0 text-destructive" aria-hidden="true" />
                 <p>
-                  Accounts are disabled until the server has a <code className="font-semibold">JWT_SECRET</code>{' '}
-                  environment variable of at least 32 random characters.
+                  Accounts are disabled: <code className="font-semibold">JWT_SECRET</code> is missing or shorter
+                  than 32 characters. Set a longer random value in Vars.
                 </p>
               </div>
             )}

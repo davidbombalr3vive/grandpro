@@ -10,7 +10,7 @@ export const runtime = 'nodejs'
 export async function POST(request: Request) {
   if (!isAuthConfigured()) {
     return NextResponse.json(
-      { error: 'Registration is unavailable: the server is missing JWT_SECRET.' },
+      { error: 'Registration is unavailable: JWT_SECRET is missing or shorter than 32 characters.' },
       { status: 503 },
     )
   }
